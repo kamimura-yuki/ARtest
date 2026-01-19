@@ -35,16 +35,15 @@
 
 <model-viewer 
     src="model.glb" 
-    alt="3Dモデル"
     ar
-    ar-modes="webxr scene-viewer quick-look"
+    /* scene-viewer を先頭に戻す */
+    ar-modes="scene-viewer webxr quick-look" 
     camera-controls
     auto-rotate
-    
-    shadow-intensity="1.5"
+    shadow-intensity="1"
+    /* 以下の色調整は Scene Viewer では無視される可能性がありますが、念のため残します */
     tone-mapping="commerce"
     exposure="0.75"
-    environment-image="neutral"
 >
     <button slot="ar-button" class="ar-button">
         👋 ARを開始する
