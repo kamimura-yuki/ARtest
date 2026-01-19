@@ -33,20 +33,23 @@
 </head>
 <body>
 
-    <model-viewer 
-        src="model.glb" 
-        alt="3Dモデルのデモ"
-        ar
-        ar-modes="scene-viewer webxr quick-look"
-        camera-controls
-        auto-rotate
-        shadow-intensity="1">
-        
-        <button slot="ar-button" class="ar-button">
-            👋 ARを開始する
-        </button>
-
-    </model-viewer>
+<model-viewer 
+    src="model.glb" 
+    alt="3Dモデル"
+    ar
+    ar-modes="webxr scene-viewer quick-look"
+    camera-controls
+    auto-rotate
+    
+    shadow-intensity="1.5"
+    tone-mapping="commerce"
+    exposure="0.75"
+    environment-image="neutral"
+>
+    <button slot="ar-button" class="ar-button">
+        👋 ARを開始する
+    </button>
+</model-viewer>
 
 </body>
 </html>
